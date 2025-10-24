@@ -1,16 +1,13 @@
 ---
-
+import MainLayout from '../layouts/MainLayout.astro';
+import CardMetric from '../components/CardMetric.astro';
+import { metrics } from '../data/metrics';
 ---
-
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<MainLayout>
+  <h1 style="color:#1e1e2f; margin-bottom:1rem;">Resumen de Actividad</h1>
+  <div style="display:flex; flex-wrap:wrap;">
+    {metrics.map(metric => (
+      <CardMetric title={metric.title} value={metric.value} />
+    ))}
+  </div>
+</MainLayout>

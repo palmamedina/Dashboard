@@ -1,0 +1,23 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import RegistroItem from '../components/RegistroItem.astro';
+import { registros } from '../data/registros';
+---
+<MainLayout>
+  <h1 style="color:#1e1e2f; margin-bottom:1rem;">Historial de Registros</h1>
+  <table style="width:100%; border-collapse:collapse; background:#fff; border-radius:0.5rem; overflow:hidden;">
+    <thead>
+      <tr style="background:#1e1e2f; color:#fff;">
+        <th style="padding:0.5rem;">Usuario</th>
+        <th>Acción</th>
+        <th>Fecha</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      {registros.map(registro => (
+        <RegistroItem registro={registro} />
+      ))}
+    </tbody>
+  </table>
+</MainLayout>

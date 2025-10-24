@@ -1,0 +1,13 @@
+---
+interface Props {
+  title: string;
+  value: number;
+}
+const { title, value } = Astro.props;
+---
+<div style="flex:1; min-width:150px; margin:0.5rem; padding:1rem; background:#00bfff; color:#fff; border-radius:0.5rem; text-align:center; cursor:pointer; transition: transform 0.2s;"
+     onmouseover="this.style.transform='scale(1.05)'" 
+     onmouseout="this.style.transform='scale(1)'">
+  <h3>{title}</h3>
+  <p style="font-size:1.5rem; font-weight:bold;">{value}</p>
+</div>

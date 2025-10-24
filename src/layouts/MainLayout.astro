@@ -1,0 +1,15 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+---
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard de Actividad</title>
+  </head>
+  <body style="margin:0; font-family:Arial, sans-serif; display:flex;">
+    <Sidebar />
+    <main style="flex:1; padding:2rem; background:#f0f2f5;">
+      <slot />
+    </main>
+  </body>
+</html>

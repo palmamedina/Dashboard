@@ -1,0 +1,12 @@
+---
+interface Props {
+  registro: { usuario: string; accion: string; fecha: string; total: number };
+}
+const { registro } = Astro.props;
+---
+<tr style="border-bottom:1px solid #ccc;">
+  <td style="padding:0.5rem;">{registro.usuario}</td>
+  <td>{registro.accion}</td>
+  <td>{registro.fecha}</td>
+  <td>${registro.total}</td>
+</tr>
